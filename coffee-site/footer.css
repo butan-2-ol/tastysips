@@ -1,0 +1,79 @@
+footer {
+    background: #674433; /* Rich coffee brown */
+    color: #eee;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+/* --- TOP SECTION: Social Media Links --- */
+.social-media-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.social-media-links p {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.social-media-links ul {
+    display: flex;
+    gap: 1.5rem;
+    padding: 0;
+}
+
+.social-media-links li {
+    list-style: none;
+}
+
+.social-media-links a {
+    text-decoration: none;
+    color: #F7F2E9;
+    background: #3D2C24;
+    padding: .6rem 1rem;
+    border-radius: 8px;
+    transition: .3s ease;
+}
+
+.social-media-links a:hover {
+    background: #6F4E37;
+    color: white;
+}
+
+/* --- MIDDLE SECTION: Location + Hours --- */
+footer section {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    font-size: 1.2rem;
+}
+
+footer address {
+    font-style: normal;
+    line-height: 1.6;
+    border-right:2px solid rgba(255,255,255,0.2);
+    padding-right: 1em;
+}
+
+/* --- BOTTOM COPYRIGHT SECTION --- */
+.copyrights {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 1.5rem;
+}
+
+.copyrights p {
+    margin: 0;
+}
+
+
+footer img {
+    border-radius: 100px;
+}

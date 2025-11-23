@@ -1,0 +1,350 @@
+main {
+    background: url(images/hero-2.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size:  1.5rem;
+    justify-content: space-around;
+    color: #eeff;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero h1 {
+    font-family: Garamond, serif, Courier;
+    font-size: 2.5em;
+}
+
+.hero p {
+    font-family: Copperplate, Brush Script MT;
+}
+
+button {
+    padding: 1.1em;
+    border-radius: 3em;
+    background: #E6D5B8;
+    border: none;
+    color: #795548;
+    transition: all 0.4s ease;
+}
+
+button:hover {
+    background: #6F4E37;
+    color: white;
+    border: none;
+    border-radius: 1.5em;
+    padding: 0.8rem 1.5rem;
+}
+
+.featured {
+    background: #bb9456;
+    padding: 4rem 4rem;
+}
+
+.featured h2 {
+    padding: 1rem 0 2rem 0;
+    /*height: 2rem;*/
+    background: #bb9456;
+    font-size: 2.8rem;
+    font-family: monospace;
+    text-align: center;
+    
+} 
+.featured-card {
+    background: #ebd6b5;
+    padding: 1.4em;
+    max-width: 25rem;
+    border-radius: 2.3em;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+   //* align-items: stretch;*/
+
+}
+
+.featured-card img {
+    overflow: hidden;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 2.5rem 2.5rem 0 0;
+}
+
+
+.featured-container {
+    display: grid;
+    grid-template-columns:  repeat( auto-fit, minmax(280px, 1fr));
+    gap: 2em !important;
+    padding: 4rem 2em 0 2em;
+    background: #bb9456;
+    
+}
+
+.featured-button {
+    /*padding: 1.1em;*/
+    border-radius: 3em;
+    background: #897a5f;
+    border: none;
+    color: #130e0c;
+    transition: all 0.4s ease;
+    padding: 1.2rem 1.2rem;
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+.featured-button:hover {
+    background: #6F4E37;
+    color: white;
+    border: none;
+    border-radius: 1.5em;
+    padding: 0.8rem 1.5rem;
+}
+
+.featured-card h3 {
+    font-family: Georgia, Garamond;
+    font-size: 1.4rem;
+    padding: 1.5em 0 1.5em;
+}
+
+.choose-us {
+background: #b67d4f;
+padding: 2rem 1rem;
+}
+
+.choose-us h2 {
+    text-align: center;
+    font-size: 2rem;
+    padding: 4rem 1rem;
+}
+.choose-us-container {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   gap: 2rem !important;
+   padding: 4rem 4rem;
+}
+.choose-us-card {
+    background: #cfa889;
+    padding: 2rem 2rem;
+    border-radius: 1.2em;
+    display: flex;
+    flex-direction: column;
+    max-width: 25rem;
+    height: 100%;
+    font-family: Tahoma;
+
+}
+
+.choose-us-card button {
+    margin-top: auto;
+}
+
+/* ===== TESTIMONIALS SECTION ===== */
+.testimony {
+    background: #F7F2E9;
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+    font: Geneva;
+    padding-top: 2em;
+}
+
+
+.testimonials {
+    background: #F7F2E9; /* light latte background */
+    padding: 3rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    border-radius: 10px;
+    margin: 3rem 0;
+}
+
+.testimonials aside {
+    background: #6F4E37;   /* warm coffee brown */
+    color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.testimonials aside:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 14px rgba(0,0,0,0.22);
+}
+
+/* ===== CONTACT + OPEN HOURS SECTION ===== */
+.contact-open-hours {
+    background: #3D2C24; /* darker espresso brown */
+    color: #eee;
+    display: flex;
+    justify-content: space-between;
+    padding: 3rem 2rem;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.contact-open-hours address {
+    font-size: 1.3rem;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.contact-open-hours h3 {
+    font-size: 1.5rem;
+    margin-bottom: .8rem;
+    color: #F7F2E9;
+}
+
+.contact-open-hours article {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 768px) {
+
+    /* ------ HEADER ------ */
+    header {
+        flex-direction: column;
+        padding: 1.5em;
+        text-align: center;
+        gap: 1.2em;
+    }
+
+    header ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 1rem;
+    }
+
+    header img {
+        width: 80px;
+        height: auto;
+    }
+
+
+
+    /* ------ HERO SECTION ------ */
+    main {
+        height: auto;
+        padding: 4rem 1rem;
+        background-attachment: scroll; /* Fix for mobile */
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    main button {
+        width: 100%;
+        max-width: 250px;
+        margin-top: 1rem;
+    }
+
+
+
+    /* ------ FEATURED SECTION ------ */
+    .featured {
+        padding: 2rem 1rem;
+    }
+
+    .featured h2 {
+        font-size: 2rem;
+    }
+
+    .featured-card img {
+        height: 220px;
+    }
+
+    .featured-container {
+        padding: 2rem 0;
+    }
+
+
+
+    /* ------ CHOOSE US ------ */
+    .choose-us {
+        padding: 2rem 1rem;
+    }
+
+    .choose-us h2 {
+        font-size: 1.8rem;
+    }
+
+    .choose-us-container {
+        padding: 2rem 0;
+        grid-template-columns: 1fr; /* One column */
+    }
+
+
+
+    /* ------ TESTIMONIALS ------ */
+    .testimony {
+        font-size: 1.8rem;
+        padding: 1rem;
+    }
+
+    .testimonials {
+        padding: 1.5rem 1rem;
+        grid-template-columns: 1fr;
+    }
+
+
+
+    /* ------ CONTACT + HOURS ------ */
+    .contact-open-hours {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+
+    .contact-open-hours address,
+    .contact-open-hours article {
+        font-size: 1rem;
+    }
+
+
+
+    /* ------ FOOTER ------ */
+    footer {
+        align-items: center;
+        text-align: center;
+    }
+
+    footer section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer address {
+        border: none;
+        padding: 0;
+    }
+
+    .copyrights {
+        flex-direction: column;
+        align-items: center;
+    }
+}
