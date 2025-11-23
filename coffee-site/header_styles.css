@@ -6,7 +6,7 @@
 header {
     display:  flex;
     background: #3D2C24;
-    padding: 4em;
+    padding: 2em;
     justify-content: space-between;
    /* border-radius: 10px;*/
     margin: 0;
@@ -38,10 +38,12 @@ nav a:hover {
 }
     
 header li {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
+    font-style: bold;
 }
 
 header img {
     border-radius: 100px;
-    height: auto;
+    /*height: auto;*/
+    width: 50px;
 }
